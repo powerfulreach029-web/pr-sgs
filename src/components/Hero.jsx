@@ -27,8 +27,8 @@ const Hero = () => {
             </p>
             
             <div style={{ display: 'flex', gap: '1.25rem', alignItems: 'center', flexWrap: 'wrap' }}>
-              <a href="#contact" className="btn-primary">
-                Digitaliser mon École
+              <a href="https://pr-scl.netlify.app/" className="btn-primary">
+                Commencer Maintenant
                 <ArrowRight size={20} />
               </a>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--text-muted)', fontSize: '0.875rem', fontWeight: 600 }}>

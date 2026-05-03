@@ -48,9 +48,9 @@ const Navbar = ({ theme, toggleTheme }) => {
 
         {/* Desktop Menu */}
         <div className="nav-links" style={{ display: 'flex', alignItems: 'center', gap: '2rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '2rem' }}>
             {navLinks.map((link) => (
-              <a key={link.name} href={link.href} className="nav-link" style={{ fontSize: '0.9rem' }}>
+              <a key={link.name} href={link.href} className="nav-link">
                 {link.name}
               </a>
             ))}
@@ -60,25 +60,27 @@ const Navbar = ({ theme, toggleTheme }) => {
 
           <button 
             onClick={toggleTheme}
+            className="theme-toggle"
             style={{ 
               background: 'var(--bg-glass)', 
               border: '1px solid var(--border-glass)', 
-              borderRadius: '10px', 
-              width: '40px', 
-              height: '40px', 
+              borderRadius: '12px', 
+              width: '42px', 
+              height: '42px', 
               display: 'flex', 
               alignItems: 'center', 
               justifyContent: 'center',
               cursor: 'pointer',
               color: 'var(--text-main)',
-              transition: 'all 0.3s ease'
+              transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+              boxShadow: '0 4px 10px rgba(0,0,0,0.1)'
             }}
           >
             {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
           </button>
 
-          <a href="#security" className="btn-primary" style={{ padding: '0.6rem 1.2rem', fontSize: '0.875rem' }}>
-            Sécuriser
+          <a href="https://pr-scl.netlify.app/" className="btn-primary" style={{ padding: '0.6rem 1.2rem', fontSize: '0.875rem' }}>
+            Commencer
           </a>
         </div>
 

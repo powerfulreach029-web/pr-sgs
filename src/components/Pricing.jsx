@@ -87,7 +87,9 @@ const Pricing = () => {
               </div>
 
               <a 
-                href="#contact" 
+                href={`https://wa.me/242050133271?text=${encodeURIComponent(`Bonjour, je souhaite prendre un abonnement pour mon établissement scolaire au prix de ${plan.price} FCFA (${plan.name})`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-primary" 
                 style={{ width: '100%', background: plan.highlight ? 'var(--primary)' : 'var(--bg-card)', border: plan.highlight ? 'none' : '1px solid var(--border-glass)', fontSize: '0.875rem' }}
               >

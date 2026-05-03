@@ -10,6 +10,7 @@ import ThemePreview from './components/ThemePreview';
 import Pricing from './components/Pricing';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import WhatsAppFloat from './components/WhatsAppFloat';
 
 function App() {
   const [theme, setTheme] = useState('dark');
@@ -60,6 +61,7 @@ function App() {
       <Pricing />
       <Contact />
       <Footer />
+      <WhatsAppFloat />
     </div>
   );
 }

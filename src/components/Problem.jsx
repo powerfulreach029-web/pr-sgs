@@ -38,7 +38,7 @@ const Problem = () => {
           </p>
         </motion.div>
 
-        <div className="pricing-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2rem' }}>
+        <div className="problem-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2rem' }}>
           {points.map((point, index) => (
             <motion.div
               key={index}
@@ -57,6 +57,24 @@ const Problem = () => {
             </motion.div>
           ))}
         </div>
+        
+        <style>{`
+          @media (max-width: 768px) {
+            .problem-grid {
+              display: flex !important;
+              overflow-x: auto !important;
+              padding: 1rem 0.5rem 2rem !important;
+              scroll-snap-type: x mandatory !important;
+              gap: 1.5rem !important;
+              scrollbar-width: none;
+            }
+            .problem-grid::-webkit-scrollbar { display: none; }
+            .problem-grid .glass-card {
+              min-width: 85vw !important;
+              scroll-snap-align: center !important;
+            }
+          }
+        `}</style>
         
         <motion.div
           initial={{ opacity: 0 }}

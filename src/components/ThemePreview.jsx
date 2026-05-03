@@ -22,11 +22,10 @@ const ThemePreview = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="glass-card"
-            style={{ padding: '1rem', position: 'relative' }}
+            style={{ padding: '0.75rem', position: 'relative' }}
           >
-            <div style={{ position: 'absolute', top: '2rem', left: '2rem', background: 'white', color: 'black', padding: '0.5rem 1rem', borderRadius: '100px', display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 700, zIndex: 10 }}>
-              <Sun size={16} />
-              MODE CLAIR
+            <div style={{ position: 'absolute', top: '1.5rem', left: '1.5rem', background: 'white', color: 'black', width: '32px', height: '32px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, zIndex: 10, boxShadow: '0 4px 10px rgba(0,0,0,0.1)' }}>
+              <Sun size={14} />
             </div>
             <img 
               src={IMAGES.dashboard} 
@@ -40,11 +39,10 @@ const ThemePreview = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="glass-card"
-            style={{ padding: '1rem', position: 'relative', border: '1px solid var(--primary)' }}
+            style={{ padding: '0.75rem', position: 'relative', border: '1px solid var(--primary)' }}
           >
-            <div style={{ position: 'absolute', top: '2rem', left: '2rem', background: 'var(--primary)', color: 'white', padding: '0.5rem 1rem', borderRadius: '100px', display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 700, zIndex: 10 }}>
-              <Moon size={16} />
-              MODE SOMBRE
+            <div style={{ position: 'absolute', top: '1.5rem', left: '1.5rem', background: 'var(--primary)', color: 'white', width: '32px', height: '32px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, zIndex: 10, boxShadow: '0 4px 15px var(--primary-glow)' }}>
+              <Moon size={14} />
             </div>
             <img 
               src={IMAGES.darkMode} 

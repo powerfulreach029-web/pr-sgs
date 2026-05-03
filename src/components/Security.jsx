@@ -52,30 +52,42 @@ const Security = () => {
             viewport={{ once: true }}
             style={{ width: '100%' }}
           >
-            <div className="glass-card" style={{ padding: '0.5rem', position: 'relative', overflow: 'hidden', boxShadow: '0 25px 50px rgba(0,0,0,0.4)' }}>
-              <img 
-                src={IMAGES.reportCard} 
-                alt="Bulletin Sécurisé PR-SGS" 
-                style={{ width: '100%', borderRadius: '16px' }} 
-              />
-              
-              {/* Scan Overlay Animation */}
-              <motion.div 
-                animate={{ top: ['0%', '95%', '0%'] }}
-                transition={{ duration: 3, repeat: Infinity, ease: 'linear' }}
-                style={{
-                  position: 'absolute',
-                  left: 0,
-                  right: 0,
-                  height: '2px',
-                  background: 'var(--primary)',
-                  boxShadow: '0 0 15px var(--primary), 0 0 30px var(--primary)',
-                  zIndex: 2
-                }}
-              />
-              
-              {/* QR Code Highlight Overlay */}
-              <div style={{ position: 'absolute', bottom: '15%', right: '15%', width: 'clamp(60px, 15vw, 100px)', height: 'clamp(60px, 15vw, 100px)', border: '2px solid var(--primary)', borderRadius: '8px', boxShadow: '0 0 20px var(--primary-glow)', zIndex: 1 }}></div>
+            <div className="perspective-container">
+              <div className="glass-card perspective-card" style={{ padding: '0.5rem', position: 'relative', overflow: 'hidden' }}>
+                <img 
+                  src={IMAGES.reportCard} 
+                  alt="Bulletin Sécurisé PR-SGS" 
+                  style={{ width: '100%', borderRadius: '16px' }} 
+                />
+                
+                {/* Scan Overlay Animation */}
+                <motion.div 
+                  animate={{ top: ['0%', '95%', '0%'] }}
+                  transition={{ duration: 3, repeat: Infinity, ease: 'linear' }}
+                  style={{
+                    position: 'absolute',
+                    left: 0,
+                    right: 0,
+                    height: '2px',
+                    background: 'var(--primary)',
+                    boxShadow: '0 0 15px var(--primary), 0 0 30px var(--primary)',
+                    zIndex: 2
+                  }}
+                />
+                
+                {/* QR Code Zoom Scanner Overlay */}
+                <div 
+                  className="zoom-scanner" 
+                  style={{ 
+                    top: '28%', 
+                    right: '26%', 
+                    width: 'clamp(50px, 12vw, 80px)', 
+                    height: 'clamp(50px, 12vw, 80px)' 
+                  }}
+                >
+                  <div style={{ width: '70%', height: '70%', border: '1px solid var(--primary)', borderRadius: '4px', opacity: 0.3 }}></div>
+                </div>
+              </div>
             </div>
           </motion.div>
         </div>
