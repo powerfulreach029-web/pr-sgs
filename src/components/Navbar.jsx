@@ -25,6 +25,7 @@ const Navbar = ({ theme, toggleTheme }) => {
   const navLinks = [
     { name: 'Solutions', href: '#solution' },
     { name: 'Fonctions', href: '#features' },
+    { name: 'Application', href: '#mobile-app' },
     { name: 'Sécurité', href: '#security' },
     { name: 'Tarifs', href: '#pricing' },
   ];

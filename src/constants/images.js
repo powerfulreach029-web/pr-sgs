@@ -21,4 +21,9 @@ export const IMAGES = {
   configPrices: new URL('../assets/images/configuration prix de paiement par classes.png', import.meta.url).href,
   eval: new URL('../assets/images/page de suivi et evaluation.png', import.meta.url).href,
   errorMatricule: new URL('../assets/images/erreur mauvais matricule.png', import.meta.url).href,
+  dashboardMobile: new URL('../assets/images/tableau de bord mobile.png', import.meta.url).href,
+  accountingMobile: new URL('../assets/images/page compta mobile.png', import.meta.url).href,
+  recoveryMobile: new URL('../assets/images/recouvrement des frais mobile.png', import.meta.url).href,
+  notesMobile: new URL('../assets/images/note d\'eleve mobile.png', import.meta.url).href,
+  settingsMobile: new URL('../assets/images/Menu parametre mobile.png', import.meta.url).href,
 };

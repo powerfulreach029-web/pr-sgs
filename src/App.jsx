@@ -5,6 +5,7 @@ import Hero from './components/Hero';
 import Problem from './components/Problem';
 import Solution from './components/Solution';
 import Features from './components/Features';
+import MobileApp from './components/MobileApp';
 import Security from './components/Security';
 import ThemePreview from './components/ThemePreview';
 import Pricing from './components/Pricing';
@@ -56,6 +57,7 @@ function App() {
       <Problem />
       <Solution />
       <Features />
+      <MobileApp />
       <Security />
       <ThemePreview />
       <Pricing />
